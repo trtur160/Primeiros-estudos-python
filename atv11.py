@@ -1,0 +1,10 @@
+n = input('digite um número de 0 a 9999: ')
+u = (n[3]) 
+d = (n[2])
+c = (n[1])
+m = (n[0])
+
+print(f'unidades: {u}')
+print(f'dezenas: {d}')
+print(f'centenas: {c}')
+print(f'milhar: {m}')

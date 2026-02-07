@@ -1,0 +1,7 @@
+f = input('escreva uma frase: ')
+a = f.count('a')
+p = f.find('a')
+u = f.rfind('a')
+print(f'sua frase tem o número de {a} letras a')
+print(f'a preimeira vez que apareceu foi na posição {p}')
+print(f'a ultima vez que apareceu foi na posição {u}')
